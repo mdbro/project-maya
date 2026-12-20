@@ -1,7 +1,6 @@
 > **MiniMax WSL Proposal 2 base.** Current work is governed by the [central MiniMax plan](docs/minimax-wsl/README.md) and [AGENTS.md](AGENTS.md). The upstream product documentation below is a technical reference.
 
-> The original MiniMax WSL changes owned by mdbro use [MITNC-1.0](LICENSE.mdbro).
-> Upstream Project Maya remains under [MIT](LICENSE).
+> [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE) · [Original MiniMax WSL changes owned by mdbro](LICENSE.mdbro) · [Upstream Project Maya (MIT)](LICENSE)
 
 <p align="center">English | <a href="README.ja.md">日本語</a> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.pt-BR.md">Português</a></p>
 
