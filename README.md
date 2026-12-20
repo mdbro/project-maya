@@ -1,5 +1,8 @@
 > **MiniMax WSL Proposal 2 base.** Current work is governed by the [central MiniMax plan](docs/minimax-wsl/README.md) and [AGENTS.md](AGENTS.md). The upstream product documentation below is a technical reference.
 
+> The original MiniMax WSL changes owned by mdbro use [MITNC-1.0](LICENSE.mdbro).
+> Upstream Project Maya remains under [MIT](LICENSE).
+
 <p align="center">English | <a href="README.ja.md">日本語</a> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.pt-BR.md">Português</a></p>
 
 <p align="center"><img src="assets/maya-logo.png" width="128" alt="Maya logo"></p>
@@ -377,5 +380,5 @@ Speed reports, bug reports and pull requests are welcome: [CONTRIBUTING.md](CONT
   [Lucide](https://lucide.dev) (ISC License, `serve/web/LICENSE.lucide.txt`); its UI library:
   [Preact](https://preactjs.com) (MIT License) with [htm](https://github.com/developit/htm) (Apache License 2.0),
   bundled in `serve/web/preact.js` with their notices.
-- Maya is open source under the [MIT License](LICENSE); the notices in [LICENSE](LICENSE) and `third_party/` stay
+- Upstream Maya is open source under the [MIT License](LICENSE); the notices in [LICENSE](LICENSE) and `third_party/` stay
   with every copy.
